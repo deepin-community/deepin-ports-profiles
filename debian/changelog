@@ -1,3 +1,9 @@
+deepin-ports-profiles (2026.05.25.1) unstable; urgency=medium
+
+  * add q8b support for qcom (eth dkms + firmware)
+
+ -- Chang Yang <yangchang@deepin.org>  Mon, 25 May 2026 11:01:21 +0800
+
 deepin-ports-profiles (2026.05.22.1) unstable; urgency=medium
 
   * rename q6a to qcom

@@ -18,5 +18,6 @@ esac
 mkdir -p "$DESTDIR/lib/firmware/qcom"
 cp -r /lib/firmware/qcom/qcm6490 $DESTDIR/lib/firmware/qcom/
 cp -r /lib/firmware/qcom/qcs6490 $DESTDIR/lib/firmware/qcom/
+cp -r /lib/firmware/qcom/sc8280xp $DESTDIR/lib/firmware/qcom/
 
 exit 0
