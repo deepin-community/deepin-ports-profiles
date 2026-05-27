@@ -1,3 +1,9 @@
+deepin-ports-profiles (2026.05.27.1) unstable; urgency=medium
+
+  * add blacklist for deepin-anything
+
+ -- Chang Yang <yangchang@deepin.org>  Wed, 27 May 2026 14:50:32 +0800
+
 deepin-ports-profiles (2026.05.25.1) unstable; urgency=medium
 
   * add q8b support for qcom (eth dkms + firmware)

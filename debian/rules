@@ -20,7 +20,7 @@ override_dh_install:
 
 	for pf in $(ALL_DEVICES) ; do \
 		install -Dm644 disable-hibernate/disable-hibernate.conf -t debian/$(PKG_PFX)$$pf/etc/systemd/logind.conf.d/; \
-		install -Dm644 disable-evbug/disable-evbug.conf -t debian/$(PKG_PFX)$$pf/etc/modprobe.d/; \
+		install -Dm644 module-blacklist/disable-evbug.conf -t debian/$(PKG_PFX)$$pf/etc/modprobe.d/; \
 	done
 
 	for pf in $(IMG_DEVICES) ; do \
@@ -55,6 +55,7 @@ override_dh_install:
 
 	install -Dm755 profiles/qcom/adreno -t debian/$(PKG_PFX)qcom/usr/share/initramfs-tools/hooks/
 	install -Dm644 profiles/qcom/aic-btusb-dkms.conf -t debian/$(PKG_PFX)qcom/etc/modprobe.d/
+	install -Dm644 module-blacklist/disable-deepin-anything.conf -t debian/$(PKG_PFX)qcom/etc/modprobe.d/
 
 	install -Dm644 profiles/k1/bt-init.service -t debian/$(PKG_PFX)k1/usr/lib/systemd/system/
 	install -Dm755 profiles/k1/realtek_bt.sh -t debian/$(PKG_PFX)k1/usr/bin/
