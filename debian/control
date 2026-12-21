@@ -105,8 +105,6 @@ Provides: deepin-ports-profile-q6a,
 Depends: ${misc:Depends},
          initramfs-tools,
          grub-efi,
-         aic8800-firmware,
-         aic8800-usb-dkms,
 Description: deepin ports SIG profile for qcom
 
 Package: deepin-ports-profile-cix-p1
