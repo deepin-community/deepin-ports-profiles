@@ -105,6 +105,11 @@ Provides: deepin-ports-profile-q6a,
 Depends: ${misc:Depends},
          initramfs-tools,
          grub-efi,
+         radxa-firmware,
+         radxa-firmware-qcs6490,
+         radxa-firmware-sc8280xp,
+         firmware-qcom-audioreach,
+         qcom-va-driver,
 Description: deepin ports SIG profile for qcom
 
 Package: deepin-ports-profile-cix-p1
